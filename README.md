@@ -86,6 +86,7 @@ R²DI analysis code is distributed under the **MIT License**.
 
 ## Contact
 
-**Suleiman Aminu**  
+**Suleiman Aminu**  or **AbdulAziz Ascandari** 
 University Mohammed VI Polytechnic, Morocco  
-Email: suleiman.aminu@um6p.ma; saminu83@gmail.com
+Email: suleiman.aminu@um6p.ma; saminu83@gmail.com / ryandari87@gmail.com; abdulaziz.ascandari@um6p.ma
+
